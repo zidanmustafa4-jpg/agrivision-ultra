@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+.env
+uploads/pest_images/
+.DS_Store
